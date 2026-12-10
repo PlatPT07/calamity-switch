@@ -1,0 +1,29 @@
+# Vivado generated folders (rebuilt from .xpr + .srcs)
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+
+# Vivado logs / journals / backups
+*.jou
+*.log
+*.str
+*.backup.*
+vivado_pid*.zip
+webtalk*
+
+# Synthesis checkpoint copied into srcs by Vivado (regenerated on build)
+*.srcs/utils_1/
+
+# Simulation outputs
+*.wdb
+*.vcd
+xsim.dir/
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*~
